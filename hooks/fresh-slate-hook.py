@@ -42,7 +42,7 @@ def advice(ctx, t, now):
                 "context), then do the work there. One line to the user at most." % (idle, ctx // 1000))
     if ctx >= BIG:
         return ("FRESH SLATE: context %dk (a fresh session is much smaller). At the next natural stop (item done or "
-                "waiting on the user), run `/fresh-slate auto` yourself. Don't ask him; one line at most." % (ctx // 1000))
+                "waiting on the user), run `/fresh-slate auto` yourself. Don't ask the user; one line at most." % (ctx // 1000))
     return None
 
 def main():
