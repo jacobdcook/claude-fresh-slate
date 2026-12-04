@@ -18,7 +18,7 @@ to type `/clear`, then `/fresh-slate restore <slug>`.
 ## Install
 
 ```bash
-git clone <this repo> ~/claude-fresh-slate
+git clone https://github.com/jacobdcook/claude-fresh-slate ~/claude-fresh-slate
 mkdir -p ~/.claude/hooks ~/.claude/skills
 cp ~/claude-fresh-slate/hooks/fresh-slate-hook.py ~/.claude/hooks/
 cp -r ~/claude-fresh-slate/skills/fresh-slate ~/.claude/skills/
